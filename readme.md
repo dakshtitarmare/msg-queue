@@ -1,8 +1,8 @@
 # Message Queue Implementation with BullMQ
 
-This repository contains my implementation of a background processing system using **BullMQ** and **Redis**, inspired by [Piyush Garg's comprehensive crash course](https://www.youtube.com/).
+This repository contains my implementation of a background processing system using **BullMQ** and **Redis**, inspired by [Piyush Garg's comprehensive crash course](https://youtu.be/yXPKB7fHxfo?si=5Y-VWm3kvsz3dJ5G).
 
-## 🚀 What I Learned
+## What I Learned
 
 During the development of this project, I gained a deep understanding of **System Design** patterns, specifically how to handle long-running tasks without blocking the main execution thread.
 
@@ -18,9 +18,9 @@ During the development of this project, I gained a deep understanding of **Syste
 
 ---
 
-## 📺 Why this Tutorial was Helpful
+## Why this Tutorial was Helpful
 
-The video [What are Message Queues?](https://www.youtube.com/) was instrumental in bridging the gap between theory and code.
+The video [What are Message Queues?](https://youtu.be/yXPKB7fHxfo?si=5Y-VWm3kvsz3dJ5G/) was instrumental in bridging the gap between theory and code.
 
 * **The "Why" Before the "How":** The first 30 minutes of theory  provided the necessary context on why we need queues in a real-world backend.
 * **Visualizing the Flow:** The explanation of how messages move through different states in the queue made debugging much easier.
@@ -28,7 +28,7 @@ The video [What are Message Queues?](https://www.youtube.com/) was instrumental 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Runtime:** Node.js
 * **Library:** [BullMQ](https://bullmq.io/)
 * **Storage:** Redis in Docker
